@@ -10,21 +10,17 @@ job_id,skill
 57617575,SQL
 57584991,SQL
 57506168,SQL
-57608779,SQL
 57600411,SQL
 57601642,SQL
-57620487,SQL
 57619128,SQL
 57650007,SQL
 57554430,SQL
 57621587,SQL
-57619502,SQL
 57509068,SQL
 57628492,SQL
 57561599,SQL
 57610818,SQL
 57598020,SQL
-57620517,SQL
 57561551,SQL
 57584901,SQL
 57500048,SQL
@@ -32,10 +28,7 @@ job_id,skill
 57561581,SQL
 57561564,SQL
 57586985,SQL
-57623081,SQL
-57598013,SQL
 57624790,SQL
-57584993,SQL
 57558295,SQL
 57604077,SQL
 57570966,SQL
@@ -46,24 +39,19 @@ job_id,skill
 57620042,SQL
 57619310,SQL
 57597307,SQL
-57492097,SQL
 57507296,SQL
 57587501,SQL
 57544447,SQL
 57640922,SQL
 57582558,SQL
 57499405,SQL
-57632768,SQL
 57582216,SQL
 57587344,SQL
 57617171,SQL
 57509341,SQL
 57538768,SQL
 57417869,SQL
-57417897,SQL
-57417924,SQL
 57620332,SQL
-57417911,SQL
 57630462,SQL
 57493980,SQL
 57597414,SQL
@@ -93,7 +81,6 @@ job_id,skill
 57544870,SQL
 57635263,SQL
 57643316,SQL
-57574237,SQL
 57501500,SQL
 57613550,SQL
 57607033,SQL
@@ -110,18 +97,15 @@ job_id,skill
 57600411,Excel
 57650007,Excel
 57554430,Excel
-57619502,Excel
 57509068,Excel
 57561599,Excel
 57598020,Excel
-57620517,Excel
 57561551,Excel
 57500048,Excel
 57561569,Excel
 57561581,Excel
 57561564,Excel
 57586985,Excel
-57598013,Excel
 57624790,Excel
 57641666,Excel
 57607998,Excel
@@ -155,15 +139,12 @@ job_id,skill
 57521058,Excel
 57430581,Excel
 57561619,Excel
-57559821,Excel
 57589953,Excel
-57559818,Excel
 57604290,Excel
 57644389,Excel
 57491203,Excel
 57644323,Excel
 57643316,Excel
-57574237,Excel
 57644035,Excel
 57501500,Excel
 57607033,Excel
@@ -177,17 +158,13 @@ job_id,skill
 57584991,Python
 57506168,Python
 57554430,Python
-57619502,Python
 57509068,Python
 57628492,Python
 57561599,Python
 57561551,Python
 57584901,Python
 57500048,Python
-57623081,Python
-57598013,Python
 57624790,Python
-57584993,Python
 57540648,Python
 57562691,Python
 57588578,Python
@@ -199,15 +176,11 @@ job_id,skill
 57640922,Python
 57582558,Python
 57499405,Python
-57632768,Python
 57587344,Python
 57509341,Python
 57538768,Python
 57417869,Python
-57417897,Python
-57417924,Python
 57620332,Python
-57417911,Python
 57597414,Python
 57572028,Python
 57586623,Python
@@ -233,19 +206,15 @@ job_id,skill
 57617575,Power BI
 57592565,Power BI
 57506168,Power BI
-57608779,Power BI
 57600411,Power BI
 57601642,Power BI
-57620487,Power BI
 57554430,Power BI
 57621587,Power BI
-57619502,Power BI
 57509068,Power BI
 57628492,Power BI
 57561599,Power BI
 57610818,Power BI
 57598020,Power BI
-57620517,Power BI
 57561551,Power BI
 57500048,Power BI
 57561569,Power BI
@@ -253,8 +222,6 @@ job_id,skill
 57582134,Power BI
 57561564,Power BI
 57586985,Power BI
-57623081,Power BI
-57598013,Power BI
 57624790,Power BI
 57581999,Power BI
 57558295,Power BI
@@ -267,19 +234,14 @@ job_id,skill
 57588578,Power BI
 57620042,Power BI
 57619310,Power BI
-57492097,Power BI
 57620055,Power BI
 57646983,Power BI
 57530725,Power BI
 57530743,Power BI
 57640922,Power BI
 57499405,Power BI
-57632768,Power BI
 57417869,Power BI
-57417897,Power BI
-57417924,Power BI
 57620332,Power BI
-57417911,Power BI
 57630462,Power BI
 57493980,Power BI
 57624187,Power BI
@@ -325,18 +287,13 @@ job_id,skill
 57561551,Tableau
 57561564,Tableau
 57492098,Tableau
-57492097,Tableau
 57544447,Tableau
 57499405,Tableau
-57632768,Tableau
 57582216,Tableau
 57587344,Tableau
 57509341,Tableau
 57538768,Tableau
 57417869,Tableau
-57417897,Tableau
-57417924,Tableau
-57417911,Tableau
 57572028,Tableau
 57617195,Tableau
 57521058,Tableau
@@ -368,8 +325,6 @@ job_id,skill
 57586985,VBA
 57624187,VBA
 57561619,VBA
-57559821,VBA
-57559818,VBA
 57618703,DAX
 57628492,DAX
 57586985,DAX
@@ -411,7 +366,6 @@ job_id,skill
 57624147,Google Analytics
 57558295,Google Analytics
 57507296,Google Analytics
-57632768,Google Analytics
 57563460,Google Analytics
 57617037,Google Analytics
 57513660,Statistics
@@ -420,19 +374,14 @@ job_id,skill
 57624147,Statistics
 57584991,Statistics
 57584901,Statistics
-57584993,Statistics
 57607998,Statistics
 57597307,Statistics
 57507296,Statistics
-57632768,Statistics
 57602917,Statistics
 57587344,Statistics
 57509341,Statistics
 57538768,Statistics
 57417869,Statistics
-57417897,Statistics
-57417924,Statistics
-57417911,Statistics
 57596235,Statistics
 57536302,Statistics
 57544155,Statistics
@@ -456,20 +405,16 @@ job_id,skill
 57584991,Dashboards
 57592565,Dashboards
 57506168,Dashboards
-57608779,Dashboards
 57600411,Dashboards
 57601642,Dashboards
-57620487,Dashboards
 57619128,Dashboards
 57554430,Dashboards
 57621587,Dashboards
-57619502,Dashboards
 57509068,Dashboards
 57628492,Dashboards
 57561599,Dashboards
 57610818,Dashboards
 57598020,Dashboards
-57620517,Dashboards
 57561551,Dashboards
 57584901,Dashboards
 57500048,Dashboards
@@ -478,8 +423,6 @@ job_id,skill
 57582134,Dashboards
 57561564,Dashboards
 57586985,Dashboards
-57623081,Dashboards
-57598013,Dashboards
 57581999,Dashboards
 57558295,Dashboards
 57607998,Dashboards
@@ -490,7 +433,6 @@ job_id,skill
 57492098,Dashboards
 57620042,Dashboards
 57619310,Dashboards
-57492097,Dashboards
 57620055,Dashboards
 57646983,Dashboards
 57530725,Dashboards
@@ -498,16 +440,12 @@ job_id,skill
 57530743,Dashboards
 57640922,Dashboards
 57499405,Dashboards
-57632768,Dashboards
 57582216,Dashboards
 57587344,Dashboards
 57509341,Dashboards
 57544704,Dashboards
 57538768,Dashboards
 57417869,Dashboards
-57417897,Dashboards
-57417924,Dashboards
-57417911,Dashboards
 57630462,Dashboards
 57493980,Dashboards
 57572028,Dashboards
@@ -552,19 +490,15 @@ job_id,skill
 57584991,Stakeholders
 57592565,Stakeholders
 57506168,Stakeholders
-57608779,Stakeholders
 57600411,Stakeholders
 57601642,Stakeholders
-57620487,Stakeholders
 57650007,Stakeholders
 57554430,Stakeholders
 57621587,Stakeholders
-57619502,Stakeholders
 57509068,Stakeholders
 57628492,Stakeholders
 57610818,Stakeholders
 57598020,Stakeholders
-57620517,Stakeholders
 57561551,Stakeholders
 57584901,Stakeholders
 57500048,Stakeholders
@@ -572,10 +506,7 @@ job_id,skill
 57582134,Stakeholders
 57561564,Stakeholders
 57586985,Stakeholders
-57623081,Stakeholders
-57598013,Stakeholders
 57624790,Stakeholders
-57584993,Stakeholders
 57581999,Stakeholders
 57558295,Stakeholders
 57604077,Stakeholders
@@ -587,7 +518,6 @@ job_id,skill
 57620042,Stakeholders
 57619310,Stakeholders
 57597307,Stakeholders
-57492097,Stakeholders
 57620055,Stakeholders
 57646983,Stakeholders
 57507296,Stakeholders
@@ -600,7 +530,6 @@ job_id,skill
 57641684,Stakeholders
 57582558,Stakeholders
 57499405,Stakeholders
-57632768,Stakeholders
 57602917,Stakeholders
 57582216,Stakeholders
 57587344,Stakeholders
@@ -608,10 +537,7 @@ job_id,skill
 57544704,Stakeholders
 57538768,Stakeholders
 57417869,Stakeholders
-57417897,Stakeholders
-57417924,Stakeholders
 57620332,Stakeholders
-57417911,Stakeholders
 57563460,Stakeholders
 57630462,Stakeholders
 57493980,Stakeholders
@@ -665,13 +591,10 @@ job_id,skill
 57602981,Communication
 57617575,Communication
 57506168,Communication
-57608779,Communication
 57601642,Communication
-57620487,Communication
 57650007,Communication
 57554430,Communication
 57621587,Communication
-57619502,Communication
 57509068,Communication
 57628492,Communication
 57561599,Communication
@@ -683,10 +606,7 @@ job_id,skill
 57582134,Communication
 57561564,Communication
 57586985,Communication
-57623081,Communication
-57598013,Communication
 57624790,Communication
-57584993,Communication
 57558295,Communication
 57607998,Communication
 57570966,Communication
@@ -696,7 +616,6 @@ job_id,skill
 57620042,Communication
 57619310,Communication
 57597307,Communication
-57492097,Communication
 57620055,Communication
 57507296,Communication
 57596909,Communication
@@ -707,7 +626,6 @@ job_id,skill
 57640922,Communication
 57582558,Communication
 57499405,Communication
-57632768,Communication
 57602917,Communication
 57587344,Communication
 57536040,Communication

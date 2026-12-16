@@ -64,3 +64,11 @@ def extract_skills(df, id_col, text):
             rows.append({id_col: job_id, "skill": skill})
     return pd.DataFrame(rows)
 
+def drop_reposts(df, title_col, company_col, salary_cols):
+    """Remove the same job posted several times: same title (any case), company and salary range."""
+    key = df[title_col].str.lower().str.strip()
+    out = (df.assign(_key=key)
+             .drop_duplicates(subset=["_key", company_col] + salary_cols, keep="first")
+             .drop(columns="_key"))
+    print(f"Reposts removed: {len(df) - len(out)} ({len(df)} → {len(out)})")
+    return out
