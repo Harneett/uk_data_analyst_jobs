@@ -109,6 +109,11 @@ I started with Adzuna, but every description was capped at **500 characters**, w
 
 ---
 
+## Use of AI
+I used an AI assistant (Claude) as a guide while building this project. It helped me plan the steps, debug code, draft this README and sense-check the analysis. I ran every step myself, made the analysis decisions, and checked every key figure across Python, SQL and Power BI.
+
+---
+
 ## How to run
 1. Install the libraries:
    ```
